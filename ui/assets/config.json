@@ -1,0 +1,10 @@
+{
+    "app_name": "Skill Trend Predictor",
+    "theme": "light",
+    "default_forecast_years": 3,
+    "chart_colors": {
+        "rising": "#2ecc71",
+        "declining": "#e74c3c",
+        "stable": "#3498db"
+    }
+}

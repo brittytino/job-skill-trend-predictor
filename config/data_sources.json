@@ -1,0 +1,22 @@
+{
+    "job_portals": [
+        {
+            "name": "indeed",
+            "url": "https://www.indeed.com",
+            "enabled": true
+        },
+        {
+            "name": "linkedin",
+            "url": "https://www.linkedin.com/jobs",
+            "enabled": true
+        }
+    ],
+    "learning_platforms": [
+        {
+            "name": "coursera",
+            "url": "https://www.coursera.org",
+            "enabled": true
+        }
+    ],
+    "update_frequency_days": 7
+}
