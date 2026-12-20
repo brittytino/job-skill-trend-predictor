@@ -1574,3 +1574,7 @@ If you find this project useful, please consider giving it a star! ⭐
 ---
 
 *Last Updated: November 21, 2025*
+
+## License
+
+Released under the [MIT License](LICENSE).
